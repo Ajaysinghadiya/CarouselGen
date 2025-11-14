@@ -1,0 +1,5 @@
+{
+  "name": "CarouselGen Agent",
+  "description": "An AI-powered application that transforms raw text scripts into high-impact, ready-to-render LinkedIn carousels using a sophisticated editing and creative direction prompt for Gemini.",
+  "requestFramePermissions": []
+}
